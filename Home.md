@@ -1,16 +1,21 @@
 Welcome to the docker-rails-ssh wiki!
 
 --Linux
-# ssh app@0.0.0.0 -p 3022
+
+**ssh app@0.0.0.0 -p 3022**
 
 --Projects devem ser criados no volume do docker que esta no usuário APP
-# cd /home/app/projects/
+
+**cd /home/app/projects/**
 
 --dar permissão da pasta projects
-# chmod 777 /home/app/projects
+
+**sudo chmod 777 /home/app/projects**
 
 --exemplo de projeto
-# rails new teste -b --postgresql
 
-# cd teste
-# rails s -b 0.0.0.0
+**rails new teste -b --postgresql**
+
+**cd teste**
+
+**rails s -b 0.0.0.0**
