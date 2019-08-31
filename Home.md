@@ -2,6 +2,8 @@ Welcome to the docker-rails-ssh wiki!
 
 --Linux
 
+**docker-compose up -d**
+
 **ssh app@0.0.0.0 -p 3022**
 
 --Projects devem ser criados no volume do docker que esta no usuário APP
