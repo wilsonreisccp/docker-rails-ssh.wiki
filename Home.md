@@ -16,7 +16,7 @@ Welcome to the docker-rails-ssh wiki!
 
 **sudo chmod 777 /home/app/projects**
 
-**senha: app
+**senha: app**
 
 --exemplo de projeto
 
